@@ -34,6 +34,6 @@
     "companion:configure-device": "bash companion/configure-device.sh"
   },
   "devDependencies": {
-    "aedes": "1.2.0"
+    "aedes": "2.2.1"
   }
 }
